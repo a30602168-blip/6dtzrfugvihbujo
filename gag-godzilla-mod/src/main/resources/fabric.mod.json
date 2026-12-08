@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "gag",
+	"version": "${version}",
+	"name": "GAG - Godzilla (2019)",
+	"description": "Godzilla im Stil von Godzilla: King of the Monsters (2019): riesig, mit Atomstrahl, Gebrüll, Alarm-Warnung und Auftauchen aus dem Meer.",
+	"authors": [
+		"GAG"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/gag/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.GAG"
+		],
+		"client": [
+			"com.example.client.GAGClient"
+		]
+	},
+	"mixins": [
+		"gag.mixins.json",
+		{
+			"config": "gag.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

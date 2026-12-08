@@ -1,0 +1,20 @@
+{
+	"entity.gag.godzilla": "Godzilla",
+	"subtitles.gag.godzilla.roar": "Godzilla roars",
+	"subtitles.gag.godzilla.growl": "Godzilla growls",
+	"subtitles.gag.godzilla.death": "Godzilla dies",
+	"subtitles.gag.godzilla.step": "Godzilla stomps",
+	"subtitles.gag.godzilla.whoosh": "Godzilla's tail whips",
+	"subtitles.gag.godzilla.breath_charge": "Godzilla charges its atomic breath",
+	"subtitles.gag.godzilla.breath_fire": "Godzilla breathes atomic fire",
+	"subtitles.gag.godzilla.alarm": "Alarm sirens wail",
+	"entity.gag.king_ghidorah": "King Ghidorah",
+	"subtitles.gag.ghidorah.roar": "King Ghidorah screeches",
+	"subtitles.gag.ghidorah.hurt": "King Ghidorah cries",
+	"subtitles.gag.ghidorah.death": "King Ghidorah dies",
+	"subtitles.gag.ghidorah.beam": "Gravity beams crackle",
+	"subtitles.gag.ghidorah.flap": "Giant wings flap",
+	"entity.gag.godzilla_minus_one": "Godzilla Minus One",
+	"subtitles.gag.godzilla.minus_roar": "Godzilla screams",
+	"subtitles.gag.godzilla.nuke": "Nuclear explosion"
+}

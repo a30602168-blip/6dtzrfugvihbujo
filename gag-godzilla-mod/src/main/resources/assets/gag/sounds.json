@@ -1,0 +1,95 @@
+{
+	"godzilla.roar": {
+		"subtitle": "subtitles.gag.godzilla.roar",
+		"sounds": [
+			"gag:godzilla/roar1",
+			"gag:godzilla/roar2"
+		]
+	},
+	"godzilla.growl": {
+		"subtitle": "subtitles.gag.godzilla.growl",
+		"sounds": [
+			"gag:godzilla/growl"
+		]
+	},
+	"godzilla.death": {
+		"subtitle": "subtitles.gag.godzilla.death",
+		"sounds": [
+			"gag:godzilla/death"
+		]
+	},
+	"godzilla.step": {
+		"subtitle": "subtitles.gag.godzilla.step",
+		"sounds": [
+			"gag:godzilla/step"
+		]
+	},
+	"godzilla.whoosh": {
+		"subtitle": "subtitles.gag.godzilla.whoosh",
+		"sounds": [
+			"gag:godzilla/whoosh"
+		]
+	},
+	"godzilla.breath_charge": {
+		"subtitle": "subtitles.gag.godzilla.breath_charge",
+		"sounds": [
+			"gag:godzilla/breath_charge"
+		]
+	},
+	"godzilla.breath_fire": {
+		"subtitle": "subtitles.gag.godzilla.breath_fire",
+		"sounds": [
+			"gag:godzilla/breath_fire"
+		]
+	},
+	"godzilla.alarm": {
+		"subtitle": "subtitles.gag.godzilla.alarm",
+		"sounds": [
+			"gag:godzilla/alarm"
+		]
+	},
+	"ghidorah.roar": {
+		"subtitle": "subtitles.gag.ghidorah.roar",
+		"sounds": [
+			"gag:ghidorah/roar1",
+			"gag:ghidorah/roar2"
+		]
+	},
+	"ghidorah.hurt": {
+		"subtitle": "subtitles.gag.ghidorah.hurt",
+		"sounds": [
+			"gag:ghidorah/hurt"
+		]
+	},
+	"ghidorah.death": {
+		"subtitle": "subtitles.gag.ghidorah.death",
+		"sounds": [
+			"gag:ghidorah/death"
+		]
+	},
+	"ghidorah.beam": {
+		"subtitle": "subtitles.gag.ghidorah.beam",
+		"sounds": [
+			"gag:ghidorah/beam"
+		]
+	},
+	"ghidorah.flap": {
+		"subtitle": "subtitles.gag.ghidorah.flap",
+		"sounds": [
+			"gag:ghidorah/flap"
+		]
+	},
+	"godzilla.minus_roar": {
+		"subtitle": "subtitles.gag.godzilla.minus_roar",
+		"sounds": [
+			"gag:godzilla/minus_roar1",
+			"gag:godzilla/minus_roar2"
+		]
+	},
+	"godzilla.nuke": {
+		"subtitle": "subtitles.gag.godzilla.nuke",
+		"sounds": [
+			"gag:godzilla/nuke"
+		]
+	}
+}
